@@ -12,12 +12,12 @@
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=purvanshi0819&show_icons=true&theme=radical&hide_border=true&count_private=true&bg_color=0d0d0d&title_color=ff6bcb&icon_color=ff6bcb&text_color=ffffff" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=purvanshi0819&show_icons=true&theme=radical&hide_border=true&count_private=true&bg_color=0d0d0d&title_color=ff6bcb&icon_color=ff6bcb&text_color=ffffff&v=1" />
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=purvanshi0819&theme=radical&hide_border=true&background=0d0d0d&ring=ff6bcb&fire=ff6bcb&currStreakLabel=ff6bcb" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=purvanshi0819&layout=compact&theme=radical&hide_border=true&bg_color=0d0d0d&title_color=ff6bcb&text_color=ffffff" />
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=purvanshi0819&theme=radical&hide_border=true&background=0d0d0d&ring=ff6bcb&fire=ff6bcb&currStreakLabel=ff6bcb&v=1" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=purvanshi0819&layout=compact&theme=radical&hide_border=true&bg_color=0d0d0d&title_color=ff6bcb&text_color=ffffff&v=1" />
 </p>
 
 ---
