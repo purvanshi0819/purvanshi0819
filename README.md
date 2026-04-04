@@ -1,4 +1,4 @@
-<h1 align="center">Heya, I'm Purvanshi Patidar ✨</h1>
+<h1 align="center">Hey, I'm Purvanshi Patidar ✨</h1>
 
 <p align="center">
   A passionate backend developer 🚀<br>
@@ -66,4 +66,4 @@
   <img src="https://komarev.com/ghpvc/?username=purvanshi0819&label=Profile%20Views&color=ff6bcb&style=flat" alt="Profile Views" />
 </p>
 
-<h3 align="center">Hope my profile made your scroll worth it!🤍</h3>
+<!-- <h3 align="center">Hope my profile made your scroll worth it!🤍</h3> -->
